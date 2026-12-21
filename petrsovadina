@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+
+usage() {
+  echo 'petrsovadina [profile|projects|--help|--version]'
+}
+
+if [ "$#" -gt 1 ]; then usage >&2; exit 2; fi
+case "${1:---help}" in
+  --help|-h) usage; exit 0 ;;
+  --version) echo '1.0.0'; exit 0 ;;
+  profile|projects) exec curl -q --fail --silent --show-error --max-time 20 "https://petrsovadina.cz/api/v1/$1" ;;
+  *) usage >&2; exit 2 ;;
+esac
