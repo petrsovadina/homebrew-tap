@@ -1,0 +1,11 @@
+{
+  "name": "petrsovadina",
+  "version": "1.0.0",
+  "description": "Petr Sovadina CLI – veřejný profil a projekty v JSON",
+  "homepage": "https://petrsovadina.cz/cli",
+  "repository": "github:petrsovadina/homebrew-tap",
+  "bin": { "petrsovadina": "./petrsovadina" },
+  "files": ["petrsovadina"],
+  "os": ["darwin", "linux"],
+  "keywords": ["cli", "portfolio", "healthtech", "homebrew"]
+}
